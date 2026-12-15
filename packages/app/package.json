@@ -36,7 +36,7 @@
     "dompurify": "^3.2.4",
     "express": "^4.20.0",
     "express-session": "^1.18.0",
-    "fast-xml-parser": "^4.3.6",
+    "fast-xml-parser": "^5.12.1",
     "js-logger": "^1.6.1",
     "js-sha512": "^0.8.0",
     "jsonwebtoken": "^9.0.0",
