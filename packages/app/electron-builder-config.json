@@ -1,6 +1,7 @@
 {
   "productName": "live-comment",
   "appId": "ga.live-comment.desktop",
+  "afterPack": "./scripts/adhoc-sign.mjs",
   "files": [
     "package.json",
     "dist/common/**/*.js",
