@@ -1,5 +1,5 @@
 import { Plugin, PluginBuild } from 'esbuild'
-import glob from 'glob'
+import { globSync } from 'glob'
 import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -114,7 +114,7 @@ async function traverse(
 
     const destStat = await fs.promises.stat(dest).catch(() => null)
 
-    const srcList = glob.sync(e.src, { nodir: true })
+    const srcList = globSync(e.src, { nodir: true })
     if (srcList.length > 1 && e.destFile) {
       log.error(`The src are multiple files, but dest is not a directory.`)
       continue
