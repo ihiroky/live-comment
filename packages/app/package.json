@@ -30,7 +30,7 @@
     "@mui/material": "^5.15.9",
     "@mui/system": "^5.15.9",
     "@node-saml/passport-saml": "^4.0.4",
-    "body-parser": "^1.20.3",
+    "body-parser": "^1.20.9",
     "chart.js": "^3.8.0",
     "cors": "^2.8.5",
     "dompurify": "^3.5.0",
