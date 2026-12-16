@@ -5073,8 +5073,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  xml-crypto@2.1.5:
-    resolution: {integrity: sha512-xOSJmGFm+BTXmaPYk8pPV3duKo6hJuZ5niN4uMzoNcTlwYs0jAu/N3qY+ud9MhE4N7eMRuC1ayC7Yhmb7MmAWg==}
+  xml-crypto@2.1.6:
+    resolution: {integrity: sha512-jjvpO8vHNV8QFhW5bMypP+k4BjBqHe/HrpIwpPcdUnUTIJakSIuN96o3Sdah4tKu2z64kM/JHEH8iEHGCc6Gyw==}
     engines: {node: '>=0.4.0'}
 
   xml-crypto@6.4.0:
@@ -9747,7 +9747,7 @@ snapshots:
 
   plist@3.1.0:
     dependencies:
-      '@xmldom/xmldom': 0.8.10
+      '@xmldom/xmldom': 0.8.15
       base64-js: 1.5.1
       xmlbuilder: 15.1.1
 
@@ -10113,7 +10113,7 @@ snapshots:
       async: 0.2.10
       moment: 2.19.3
       valid-url: 1.0.9
-      xml-crypto: 2.1.5
+      xml-crypto: 2.1.6
       xml-encryption: 2.0.0
       xml-name-validator: 2.0.1
       xpath: 0.0.5
@@ -10127,7 +10127,7 @@ snapshots:
       flowstate: 0.4.1
       querystring: 0.2.1
       saml: https://codeload.github.com/mcguinness/node-saml/tar.gz/6c1e1c823d94cb99245c93b70348bc648a419954
-      xml-crypto: 2.1.5
+      xml-crypto: 2.1.6
       xpath: 0.0.5
       xtend: 1.0.3
 
@@ -10821,7 +10821,7 @@ snapshots:
       bufferutil: 4.0.8
       utf-8-validate: 5.0.10
 
-  xml-crypto@2.1.5:
+  xml-crypto@2.1.6:
     dependencies:
       '@xmldom/xmldom': 0.7.13
       xpath: 0.0.32
