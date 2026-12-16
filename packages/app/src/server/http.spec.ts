@@ -684,8 +684,12 @@ i0O2aH3biQSoXwJpGtlGBoJ9MNjxmckmUnry
 </EntityDescriptor>`
     /* eslint-enable */
     expect(res.statusCode).toBe(200)
-    // Remove ID attribute which change each time.
-    expect(res.text.replace(/ ID="[^"]+"/, '')).toBe(expected.replace(/ ID="[^"]+"/, ''))
+    // Ignore the generated ID and line wrapping inside certificate values.
+    const normalizeMetadata = (xml: string): string => xml
+      .replace(/ ID="[^"]+"/, '')
+      .replace(/<ds:X509Certificate>([^<]+)<\/ds:X509Certificate>/g,
+        (_, certificate: string) => `<ds:X509Certificate>${certificate.replace(/\s/g, '')}</ds:X509Certificate>`)
+    expect(normalizeMetadata(res.text)).toBe(normalizeMetadata(expected))
   })
 
   test('options', async () => {

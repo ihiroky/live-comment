@@ -437,6 +437,7 @@ function setupSamlIfRequired(app: Express, configuration: Configuration): SamlSt
   const samlStrategy = new SamlStrategy(
     {
       ...configuration.saml,
+      idpCert: configuration.saml.cert,
       audience: false,
       passReqToCallback: true,
     },
