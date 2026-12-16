@@ -83,7 +83,7 @@
     "@types/yargs": "^16.0.1",
     "concurrently": "^6.2.0",
     "cookie-parser": "^1.4.6",
-    "electron": "^33.3.0",
+    "electron": "^42.11.16",
     "electron-builder": "^24.1.0",
     "esbuild": "^0.28.1",
     "esbuild-plugin-copy-files": "file:../esbuild-plugin-copy-files",
