@@ -18,6 +18,6 @@
     "typescript": "^4.7.4"
   },
   "dependencies": {
-    "glob": "^14.0.6"
+    "glob": "^15.0.14"
   }
 }
